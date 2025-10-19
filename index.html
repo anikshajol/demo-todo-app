@@ -1,0 +1,93 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToDo app</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <header>
+      <div class="navbar bg-base-100 shadow-sm">
+        <div class="flex-1">
+          <div class="">
+            <p class="text-xl">Modern Classic To-Do</p>
+            <p>Designed for Students • Teachers • Corporate</p>
+          </div>
+        </div>
+        <div class="flex gap-2">
+          <input
+            type="text"
+            placeholder="Search"
+            class="input input-bordered w-24 md:w-auto"
+          />
+          <div class="dropdown dropdown-end">
+            <div
+              tabindex="0"
+              role="button"
+              class="btn btn-ghost btn-circle avatar"
+            >
+              <div class="w-10 rounded-full">
+                <img
+                  alt="Tailwind CSS Navbar component"
+                  src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp"
+                />
+              </div>
+            </div>
+            <ul
+              tabindex="-1"
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+            >
+              <li>
+                <a class="justify-between"> Student </a>
+              </li>
+              <li><a>Teacher</a></li>
+              <li><a>Corporate</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="mt-10">
+      <section class="grid grid-cols-3">
+        <!-- Personal Task space -->
+        <div class="">
+          <h2 class="user" id="user">Student</h2>
+        </div>
+        <!-- input -->
+        <div>
+          <div>
+            <label for="task">Task</label> <br />
+            <input
+              type="text"
+              id="task"
+              placeholder="Your Task"
+              class="input"
+            />
+          </div>
+
+          <div class="mt-6">
+            <label for="task">Description</label> <br />
+            <input
+              type="text"
+              id="description"
+              placeholder="Your Task"
+              class="input"
+            />
+          </div>
+          <button id="add-task" class="btn btn-primary mt-5">Add Task</button>
+        </div>
+      </section>
+
+      <!-- task details card -->
+      <section id="add-task"></section>
+    </main>
+    <footer></footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
